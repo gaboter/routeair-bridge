@@ -1,0 +1,24 @@
+# build output (the APK is published as a GitHub release, not committed)
+out/
+*.apk
+*.dex
+*.so
+*.class
+
+# signing keys
+*.keystore
+*.jks
+
+# local / editor files
+.idea/
+.vscode/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+
+# device logs and captures
+*.log
+*.raw
+bugreport*.zip
+bugreport*.txt

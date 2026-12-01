@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="volume_keys_desc">Пока работает мост Route Air, кнопки громкости планшета меняют громкость в наушниках, а динамики остаются выключенными. Приложение не читает содержимое экрана.</string>
+</resources>
